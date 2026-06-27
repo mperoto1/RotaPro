@@ -1,0 +1,32 @@
+# Dependências
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Build
+dist/
+web-build/
+
+# Android
+android/
+
+# iOS
+ios/
+
+# Logs
+*.log
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
